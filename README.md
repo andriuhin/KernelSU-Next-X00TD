@@ -1,4 +1,4 @@
-# LineageOS 24.0 Kernel (`KernelSU Next` + `SUSFS`) — `X00TD`
+# LineageOS 24.0 Kernel (`KernelSU Next`) — `X00TD`
 
 Automated GitHub Actions workflow for building custom **LineageOS 24.0** (Android 17, Linux `4.19`) kernels for **ASUS Zenfone Max Pro M1 (`X00TD`)** packaged with AnyKernel3.
 
